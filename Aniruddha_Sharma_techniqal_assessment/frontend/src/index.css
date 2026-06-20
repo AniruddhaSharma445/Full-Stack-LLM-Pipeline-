@@ -1,0 +1,108 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0a0b0f;
+  --bg-2: #111318;
+  --bg-3: #1a1d26;
+  --border: #2a2d3a;
+  --border-bright: #3d4155;
+  --accent: #6c63ff;
+  --accent-2: #ff6584;
+  --accent-3: #43e8c8;
+  --text: #e8eaf0;
+  --text-2: #9499b0;
+  --text-3: #555870;
+  --node-input: #1e3a5f;
+  --node-llm: #2d1f4e;
+  --node-output: #1f3d2e;
+  --node-text: #3d2a1f;
+  --node-input-accent: #4fa3e0;
+  --node-llm-accent: #9b7fe8;
+  --node-output-accent: #5ec97a;
+  --node-text-accent: #e8955c;
+  --radius: 10px;
+  --radius-sm: 6px;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-display: 'Syne', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: monospace;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+#root {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+}
+
+.react-flow__background {
+  background: var(--bg) !important;
+}
+
+.react-flow__controls {
+  background: var(--bg-2) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.react-flow__controls button {
+  background: var(--bg-2) !important;
+  border-bottom: 1px solid var(--border) !important;
+  color: var(--text-2) !important;
+  fill: var(--text-2) !important;
+}
+
+.react-flow__controls button:hover {
+  background: var(--bg-3) !important;
+}
+
+.react-flow__minimap {
+  background: var(--bg-2) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.react-flow__edge-path {
+  stroke: var(--accent) !important;
+  stroke-width: 2 !important;
+}
+
+.react-flow__handle {
+  width: 10px !important;
+  height: 10px !important;
+  border-radius: 50% !important;
+}
+
+input, select, textarea {
+  background: #0a0b0f !important;
+  color: #e8eaf0 !important;
+  border: 1px solid #2a2d3a !important;
+  border-radius: 6px !important;
+  font-family: monospace !important;
+  font-size: 11px !important;
+  padding: 4px 8px !important;
+  outline: none !important;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #6c63ff !important;
+}
+
+select option {
+  background: #111318;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #111318; }
+::-webkit-scrollbar-thumb { background: #3d4155; border-radius: 2px; }
